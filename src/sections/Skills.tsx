@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { skills, type Skill } from '../data'
 import { Reveal, SectionHead, TechIcon } from '../components/fx'
 
-const GROUPS: Skill['group'][] = ['Front-End', 'WordPress', 'Back-End', 'Tools', 'Mobile & More']
+const GROUPS: Skill['group'][] = ['Front-End', 'WordPress', 'Back-End', 'Design & Video', 'Mobile & More', 'Tools']
 
 /** Interactive 3D sphere of tech icons (pure DOM + math, drag to spin). */
 function TechSphere({ highlight }: { highlight: string | null }) {

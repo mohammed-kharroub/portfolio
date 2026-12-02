@@ -108,8 +108,8 @@ export default function Hero({ ready }: { ready: boolean }) {
           transition={{ delay: 1.1, duration: 0.8 }}
           className="mt-6 max-w-xl text-base text-[var(--muted)] sm:text-lg"
         >
-          I design and build <span className="text-white">fast, immersive and conversion-ready</span> web experiences — from React &amp; Three.js
-          interfaces to WordPress &amp; WooCommerce stores that sell.
+          I build <span className="text-white">websites, online stores and web apps</span> — React, Next.js, WordPress &amp; WooCommerce — and design the
+          brands, visuals and videos around them.
         </motion.p>
 
         <motion.div

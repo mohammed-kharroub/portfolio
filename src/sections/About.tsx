@@ -42,7 +42,7 @@ export default function About() {
                 transition={{ repeat: Infinity, duration: 6 }}
                 className="glass absolute -left-2 bottom-24 rounded-xl px-3 py-2 font-mono text-[10px] uppercase tracking-widest text-gold-neon sm:-left-10"
               >
-                ◉ WordPress Pro
+                ◉ Design · Video
               </motion.div>
             </div>
           </Reveal>
@@ -50,12 +50,13 @@ export default function About() {
           <div>
             <Reveal>
               <p className="text-xl leading-relaxed text-white/90 md:text-2xl">
-                <span className="text-grad font-semibold">Front-end &amp; WordPress developer</span> from Tangier, Morocco.
+                <span className="text-grad font-semibold">Web developer &amp; digital designer</span> from Tangier, Morocco.
               </p>
               <p className="mt-5 text-base leading-relaxed text-[var(--muted)] md:text-lg">{profile.summary}</p>
               <p className="mt-4 text-base leading-relaxed text-[var(--muted)] md:text-lg">
-                Since 2021 I've worked with clients as a freelancer, completed an internship at <span className="text-white">MONEY GENOM</span>, and earned a
-                Professional Licence in Web &amp; Mobile development with <span className="text-gold-neon">Mention Bien</span>.
+                I've interned at the startup <span className="text-white">MONEY GENOM</span>, created and taught a front-end workshop for beginners, and hold a
+                French–Moroccan double degree in web &amp; mobile development. I'm now pursuing a{' '}
+                <span className="text-gold-neon">Master's in Computer Systems Engineering</span> at ENSIT Tangier.
               </p>
             </Reveal>
 

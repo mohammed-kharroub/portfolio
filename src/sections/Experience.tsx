@@ -11,7 +11,7 @@ export default function Experience() {
   return (
     <section id="experience" className="relative px-5 py-28 sm:px-8 md:py-40">
       <div className="mx-auto max-w-6xl">
-        <SectionHead index="03" label="Log // Work history" title="Experience" sub="Five years shipping real websites for real businesses." />
+        <SectionHead index="03" label="Log // Work history" title="Experience" sub="Freelance projects, a startup internship, teaching — and a few detours that taught me teamwork." />
 
         <div ref={ref} className="relative">
           {/* track */}

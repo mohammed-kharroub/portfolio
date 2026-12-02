@@ -12,6 +12,12 @@ function Arrow() {
   )
 }
 
+/** Real screenshot of the project when we have one, otherwise the generated cover art. */
+function Cover({ p }: { p: Project }) {
+  if (!p.image) return <ProjectCover p={p} />
+  return <img src={p.image} alt={`Screenshot of ${p.title}`} loading="lazy" className="h-full w-full object-cover" />
+}
+
 function FeaturedCard({ p, i }: { p: Project; i: number }) {
   const flip = i % 2 === 1
   return (
@@ -20,7 +26,7 @@ function FeaturedCard({ p, i }: { p: Project; i: number }) {
         <div className={flip ? 'lg:order-2' : ''}>
           <Tilt className="glow-border relative overflow-hidden rounded-3xl" max={8}>
             <a href={p.repo} target="_blank" rel="noreferrer" className="block aspect-[16/10]">
-              <ProjectCover p={p} />
+              <Cover p={p} />
             </a>
             <span className="corner tl" />
             <span className="corner br" />
@@ -54,7 +60,7 @@ const SmallCard = forwardRef<HTMLDivElement, { p: Project }>(function SmallCard(
         <a href={p.repo} target="_blank" rel="noreferrer" className="flex h-full flex-col">
           <div className="aspect-[16/10] overflow-hidden">
             <div className="h-full w-full transition-transform duration-700 group-hover:scale-110">
-              <ProjectCover p={p} />
+              <Cover p={p} />
             </div>
           </div>
           <div className="flex flex-1 flex-col p-5">
@@ -191,14 +197,14 @@ function GitHubPanel() {
 export default function Projects() {
   const featured = projects.filter((p) => p.featured)
   const rest = projects.filter((p) => !p.featured)
-  const filters = ['All', 'React', 'TypeScript', 'JavaScript', 'Python']
+  const filters = ['All', 'React', 'TypeScript', 'JavaScript', 'HTML']
   const [f, setF] = useState('All')
   const shown = rest.filter((p) => f === 'All' || p.stack.includes(f))
 
   return (
     <section id="projects" className="relative px-5 py-28 sm:px-8 md:py-40">
       <div className="mx-auto max-w-7xl">
-        <SectionHead index="04" label="Archive // Selected work" title="Projects" sub="From a full LMS platform to WebGL experiments and open-source plugins." />
+        <SectionHead index="04" label="Archive // Selected work" title="Projects" sub="From a full LMS platform and a desktop app to WebGL experiments and open-source plugins." />
 
         <div className="space-y-24 md:space-y-32">
           {featured.map((p, i) => (

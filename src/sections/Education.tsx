@@ -37,7 +37,7 @@ export default function Education() {
             Certi<span className="text-grad">fications</span>
           </h3>
         </Reveal>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {certifications.map((c, i) => (
             <motion.div
               key={c.title}
