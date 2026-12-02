@@ -124,7 +124,7 @@ export default function Skills() {
   return (
     <section id="skills" className="relative py-28 md:py-40">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <SectionHead index="02" label="Arsenal // Tech stack" title="Skills matrix" sub="Drag the sphere to spin it. Hover a category to isolate its modules." />
+        <SectionHead index="03" label="Arsenal // Tech stack" title="Skills matrix" sub="Drag the sphere to spin it. Hover a category to isolate its modules." />
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
             <TechSphere highlight={hl} />

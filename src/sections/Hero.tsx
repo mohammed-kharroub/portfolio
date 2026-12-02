@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react'
 import { profile } from '../data'
 import { Magnetic, Scramble } from '../components/fx'
 import { scrollToId } from '../lib/scroll'
+import { WhatsAppButton } from '../components/WhatsApp'
 
 function Typer({ words, start }: { words: string[]; start: boolean }) {
   const [i, setI] = useState(0)
@@ -122,6 +123,9 @@ export default function Hero({ ready }: { ready: boolean }) {
             <button onClick={() => scrollToId('projects')} className="btn-neon">
               View Projects <span aria-hidden>→</span>
             </button>
+          </Magnetic>
+          <Magnetic>
+            <WhatsAppButton />
           </Magnetic>
           <Magnetic>
             <button onClick={() => scrollToId('contact')} className="btn-ghost">

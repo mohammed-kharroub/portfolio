@@ -6,7 +6,9 @@ import Cursor from './components/Cursor'
 import Nav from './components/Nav'
 import Hero from './sections/Hero'
 import About from './sections/About'
+import Services from './sections/Services'
 import Skills from './sections/Skills'
+import { WhatsAppFloat } from './components/WhatsApp'
 import Experience from './sections/Experience'
 import Projects from './sections/Projects'
 import Education from './sections/Education'
@@ -28,7 +30,7 @@ export default function App() {
   const [ready, setReady] = useState(false)
   const [webgl] = useState(hasWebGL)
   const { scrollY } = useScroll()
-  const dim = useTransform(scrollY, (v) => Math.min(v / window.innerHeight, 1) * 0.5)
+  const dim = useTransform(scrollY, (v) => Math.min(v / (window.innerHeight || 1), 1) * 0.5)
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
@@ -66,12 +68,14 @@ export default function App() {
       <main className="relative z-10 overflow-x-clip">
         <Hero ready={ready} />
         <About />
+        <Services />
         <Skills />
         <Experience />
         <Projects />
         <Education />
         <Contact />
       </main>
+      <WhatsAppFloat />
     </>
   )
 }

@@ -204,7 +204,7 @@ export default function Projects() {
   return (
     <section id="projects" className="relative px-5 py-28 sm:px-8 md:py-40">
       <div className="mx-auto max-w-7xl">
-        <SectionHead index="04" label="Archive // Selected work" title="Projects" sub="From a full LMS platform and a desktop app to WebGL experiments and open-source plugins." />
+        <SectionHead index="05" label="Archive // Selected work" title="Projects" sub="From a full LMS platform and a desktop app to WebGL experiments and open-source plugins." />
 
         <div className="space-y-24 md:space-y-32">
           {featured.map((p, i) => (

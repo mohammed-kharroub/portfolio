@@ -27,7 +27,7 @@ export default function Contact() {
   return (
     <section id="contact" className="relative px-5 pb-16 pt-28 sm:px-8 md:pt-40">
       <div className="mx-auto max-w-7xl">
-        <SectionHead index="06" label="Uplink // Contact" title="Let's build the future" />
+        <SectionHead index="07" label="Uplink // Contact" title="Let's build the future" />
 
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>

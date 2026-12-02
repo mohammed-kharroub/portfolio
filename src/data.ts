@@ -13,6 +13,41 @@ export const profile = {
     'Versatile web developer and digital designer with 4+ years of freelance experience delivering websites, online stores, web and mobile apps, brand identities and video content for local and international clients. I combine development (React, Next.js, WordPress, Node.js, Python) with graphic design (Adobe Creative Cloud, Figma, Canva), video editing (Premiere Pro, DaVinci Resolve) and AI tools.',
 }
 
+const WHATSAPP_NUMBER = '212772997713'
+const WHATSAPP_MESSAGE = 'Salam Mohammed, je suis intéressé par vos services'
+export const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`
+
+export const services = [
+  {
+    id: 'web',
+    title: 'Web development',
+    text: 'Fast, responsive websites and online stores, from a landing page to a full web app.',
+    items: ['WordPress & Elementor', 'WooCommerce stores', 'React / Next.js apps'],
+    accent: '#22e8ff',
+  },
+  {
+    id: 'design',
+    title: 'Logo & graphic design',
+    text: 'A clear visual identity and content that looks good in every feed.',
+    items: ['Logos & branding', 'Social media posts', 'Marketing visuals'],
+    accent: '#a855ff',
+  },
+  {
+    id: 'video',
+    title: 'Video editing',
+    text: 'Short, punchy edits that keep people watching, made for each platform.',
+    items: ['Instagram Reels', 'TikTok videos', 'Promo videos'],
+    accent: '#ff5fa2',
+  },
+  {
+    id: 'pc',
+    title: 'PC repair & setup',
+    text: 'Get your computer fast and reliable again, at home or for your business.',
+    items: ['Windows installation', 'Hardware upgrades', 'Maintenance & cleaning'],
+    accent: '#ffc65c',
+  },
+] as const
+
 export const stats = [
   { value: 4, suffix: '+', label: 'Years freelancing' },
   { value: 27, suffix: '', label: 'Public repos' },

@@ -5,6 +5,7 @@ import { scrollToId } from '../lib/scroll'
 
 const LINKS = [
   { id: 'about', label: 'About' },
+  { id: 'services', label: 'Services' },
   { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
