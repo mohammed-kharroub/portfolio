@@ -10,7 +10,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/mohammed-kharroub-79146224b',
   cv: './Mohammed-Kharroub-CV.pdf',
   summary:
-    'Versatile web developer and digital designer with 4+ years of freelance experience delivering websites, online stores, web and mobile apps, brand identities and video content for local and international clients. I combine development (React, Next.js, WordPress, Node.js, Python) with graphic design (Adobe Creative Cloud, Figma, Canva), video editing (Premiere Pro, DaVinci Resolve) and AI tools.',
+    'Versatile web developer and digital designer who builds websites, online stores, web and mobile apps, brand identities and video content. I combine development (React, Next.js, WordPress, Node.js, Python) with graphic design (Adobe Creative Cloud, Figma, Canva), video editing (Premiere Pro, DaVinci Resolve) and AI tools.',
 }
 
 const WHATSAPP_NUMBER = '212772997713'
@@ -49,7 +49,7 @@ export const services = [
 ] as const
 
 export const stats = [
-  { value: 4, suffix: '+', label: 'Years freelancing' },
+  { value: 12, suffix: '', label: 'Projects built' },
   { value: 27, suffix: '', label: 'Public repos' },
   { value: 9, suffix: '', label: 'Certifications' },
   { value: 4, suffix: '', label: 'Languages spoken' },
@@ -104,21 +104,6 @@ export const capabilities = [
 ]
 
 export const experience = [
-  {
-    role: 'Freelance Web Developer & Digital Designer',
-    company: 'Self-Employed',
-    period: 'Feb 2021 — Present',
-    place: 'Tangier · local & international clients',
-    points: [
-      'Develop custom WordPress websites, themes and landing pages with Elementor, HTML5, CSS3 and JavaScript.',
-      'Build WooCommerce online stores with product catalogs, shopping carts and payment gateway integration.',
-      'Develop web applications and interfaces with React and Next.js.',
-      'Design logos, brand identities, social media visuals and marketing material with Adobe Creative Cloud, Figma, Canva and AI tools.',
-      'Edit promotional and social media videos with Premiere Pro and DaVinci Resolve.',
-      'Manage projects end to end: requirements, design, development, delivery and maintenance.',
-    ],
-    tags: ['WordPress', 'WooCommerce', 'React', 'Next.js', 'Design', 'Video'],
-  },
   {
     role: 'Front-End Workshop Instructor & Member',
     company: 'Growing Together Club',
