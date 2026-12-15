@@ -133,7 +133,7 @@ export const projects: Project[] = [
     description:
       'A full e-learning platform for training institutions and companies, delivered in three months. Responsive dashboards for students and administrators.',
     stack: ['React', 'Node.js', 'Bootstrap'],
-    repo: gh('E-SKILLS-AKADMY'),
+    repo: gh('e-skills-academy'),
     featured: true,
     sprite: 'xp-orb',
   },
@@ -210,7 +210,7 @@ export const projects: Project[] = [
     kind: 'Landing page',
     description: 'An animated landing page for a gaming brand.',
     stack: ['JavaScript', 'React'],
-    repo: gh('gaming-websit'),
+    repo: gh('gaming-website'),
     sprite: 'power-star',
   },
   {
@@ -219,7 +219,7 @@ export const projects: Project[] = [
     kind: 'React app',
     description: 'A React app with live search over a directory of robots, built to practise state and components.',
     stack: ['React', 'JavaScript'],
-    repo: gh('robofrinds'),
+    repo: gh('robofriends'),
     sprite: 'hologram',
   },
 ]
